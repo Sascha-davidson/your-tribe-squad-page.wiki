@@ -1,7 +1,7 @@
 # Analyseren🔎
 
 ## Doel🎯
-Het doel van deze opdracht is
+Het doel van deze opdracht is dat we met het groepje leren samenwerken, en hierbij de dev-life cycle toepassen. Het resultaat van ons samenwerken moet een squadpagina zijn, met de visite kaartjes van alle studenten uit squad b.
 
 
 ## Schetsen✍️
