@@ -1,4 +1,4 @@
-⚠️WOEK IN PROGRESS⚠️
+⚠️WORK IN PROGRESS⚠️
 
 Neem eens een kijkje door de wiki👀
 
