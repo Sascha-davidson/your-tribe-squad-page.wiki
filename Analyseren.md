@@ -1,4 +1,4 @@
-# Analyseren🔎
+# Analyse🔎
 Afgelopen week hebben we geleerd om met een team canvas te werken. Iedereen heeft zijn persoonlijke doelen ingevuld, vervolgens hebben we samen de overige aspecten ingevuld.
 
 ## Doel🎯
