@@ -5,6 +5,5 @@ Neem eens een kijkje door de wiki👀
 * Ontwerpen
 * Bouwen
 * Integreren
-* Testen
-
+* [Testen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Testen)
 ![logoschets](https://user-images.githubusercontent.com/106448490/190131832-93ef8efa-8a82-4764-a808-126053ecd5ef.jpg)
