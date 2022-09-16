@@ -12,3 +12,5 @@ Neem eens een kijkje door de wiki👀
 
 🦿 [Testen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Testen)
 
+💻 [Code](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Code)
+
