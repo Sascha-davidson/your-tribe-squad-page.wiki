@@ -1,6 +1,6 @@
 ⚠️WORK IN PROGRESS⚠️
 
-Neem eens een kijkje door de wiki👀
+### **Neem eens een kijkje door de wiki👀**
 
 🔎 [Analyseren](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Analyseren)
 
