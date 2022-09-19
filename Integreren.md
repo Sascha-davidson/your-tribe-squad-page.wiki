@@ -1,3 +1,3 @@
-# Integreren
+# Integreren📥
 
 Tijdens het maken van de puzzelstukjes liepen we al tegen een aantal problemen aan. We hebben moeten kijken hoe we de puzzel responsive kunnen krijgen. Het idee was dat je op een groot scherm de volledige puzzel kon zien. Dit zou niet mogelijk zijn voor een klein scherm. We hebben hier een oplossing voor gevonden. Wanneer het scherm kleiner wordt krijgt de gebruiker de puzzelstukjes los van elkaar te zien. Tijdens het project zijn we erachter gekomen dat de geen makkelijke manier konden vinden om de puzzelstukjes in elkaar te laten klikken zonder dat het heel ingewikkeld werd. Daarom hebben we besloten om kleine prototypes te maken van blokken met puzzelstukjes kanten en blokken zonder puzzelstukjes kant. Uiteindelijk zijn we voor het … design gegaan, en hebben we de website op de server gezet.
