@@ -14,3 +14,9 @@
 
 💻 [Code](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Code)
 
+### **Neem eens een kijkje door de repository👀**
+
+📖[Read me](https://github.com/Sascha-davidson/your-tribe-squad-page#readme)
+🚨[Issues](https://github.com/Sascha-davidson/your-tribe-squad-page/issues)
+
+
