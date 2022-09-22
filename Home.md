@@ -22,4 +22,4 @@
 
 ### **Bekijk mijn wiki👀**
 
-📖[Read me](https://github.com/Sascha-davidson/your-tribe-squad-page#wiki)
+📖[personal wiki](#)
