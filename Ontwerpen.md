@@ -1,4 +1,4 @@
-# Ontwerp
+# Ontwerp✍️
 Ralph en Demi hebben zich gefocust op de schetsen voor de front page. Het hele team heeft een aantal responsive schetsen gemaakt.  
 
 ## Schetsen✍️
