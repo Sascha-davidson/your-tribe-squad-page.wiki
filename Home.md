@@ -2,17 +2,17 @@
 
 ### **Neem eens een kijkje door de wiki👀**
 
-🔎 [Analyseren](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/1Analyseren)
+🔎 [Analyseren](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/1-Analyseren)
 
-✍️ [Ontwerpen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Ontwerpen)
+✍️ [Ontwerpen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/2-Ontwerpen)
 
-🧩 [Bouwen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Bouwen)
+🧩 [Bouwen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/3-Bouwen)
 
-📥 [Integreren](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Integreren)
+📥 [Integreren](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/4-Integreren)
 
-🦿 [Testen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Testen)
+🦿 [Testen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/5-Testen)
 
-💻 [Code](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Code)
+💻 [Code](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/6-Code)
 
 ### **Neem eens een kijkje door de repository👀**
 
