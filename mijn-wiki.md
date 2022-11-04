@@ -18,10 +18,10 @@ Ik heb de taak gekregen om een basis lay-out te maken van de squadpage. Aan het 
 
 Duneya heeft veel nieuwe code toegevoegd om de puzzle als een puzzle te maken. Ik heb hierin gekeken en geprobeerd aanpsignen in te maken maar het lukte niet. Het was een te gevorderde code voor mijn. 
 
-**Integreren**
+## Integreren
 
 Het bleek erg lastig om de puzzelstukjes te vormen met CSS. We hebben niet alle problemen kunnen oplossen maar we zijn tevreden met het resultaat. alle foto's en links werken. De Wiki en de Readme zijn up to date en de code staat live. De URL werkt.
 
-**Testen**
+## Testen
 
 Tijdens het testen merkte we dat het niet goed werkte op mobile. Ik heb naar de code gekeken maar ik begreep er niet veel van. Het was geschreven door Duneya en elke kleine ding dat ik aanpaste sloopte het meer dan dat het helpt. Hierdoor heb ik gekozen het bij haar neer Telegen om te kijken of zij het werkend krijgt voor mobile. Verder werkte de links, foto's en design prima.
