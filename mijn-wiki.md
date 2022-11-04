@@ -1,4 +1,4 @@
-**Analyseren**
+## Analyseren
 
 Tijdens de les op maandag 12 September hebben we uitleg gekregen over de your-tribe-squad-page. De opdracht was vrij duidelijk: Met een team een overzichtspagina maken van alle studenten en daar linkjes aan hangen naar alle visitekaartjes. 
 
@@ -7,12 +7,12 @@ wij hebben allemaal onze persoonlijke doelen op het teamcanvas ingevuld en de ve
 
 De opdracht en het doel snel waren snel duidelijk. Het analyseren is grotendeels in teamverband gebeurd en daarom weet ik niet zo goed wat ik nog meer kan opschrijven.
 
-**Ontwerpen**
+## Ontwerpen
 
 In de ontwerpfase hebben we een aantal schetsen gemaakt. Er is gekeken naar de visuele hiërarchie, lay-out, "fun-factor" en de haalbaarheid van het ontwerp. de volgende schetsen heb ik zelf gemaakt:
 
 
-**Bouwen**
+## Bouwen
 
 Ik heb de taak gekregen om een basis lay-out te maken van de squadpage. Aan het begin heb ik alle begin html en CSS styling neergezet zodat we vandaar uit verder kunnen werken. Daarna heb ik samen met rosa de foto's zitten bewerken met de juiste formaat en kleurprofiel dat ze mooi en goed geschikt zijn voor web. Daarna heeft Ralph er meer styling en design in gegooid. Na dat dit gebeurt was kwam ik er achter dat bij mij iets niet het zelfde er uitzag. `tussen een div en een image die in de div stond zat een wit randje van 1 px. Ik wist niet waarom ik dit had en heb daarna veel tijd verbruikt om deze te verhelpen. wat het probleem was is dat mijn laptop op 125% schaal staat(dit is aanbevolen). Hierdoor is 1px niet 1 maar 1.25, in onze design gebruikte we 3px zo voor mij was dit 3.75px. Hierdoor is de image naar boven afgerond en de border naar beneden waardoor er ruimte tussen die twee zat.` Later is de design aangepast door Duneya en was het niet meer van belang.
 
