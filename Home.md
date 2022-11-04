@@ -2,7 +2,7 @@
 
 ### **Neem eens een kijkje door de wiki👀**
 
-🔎 [Analyseren](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Analyseren)
+🔎 [Analyseren](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/1Analyseren)
 
 ✍️ [Ontwerpen](https://github.com/Sascha-davidson/your-tribe-squad-page/wiki/Ontwerpen)
 
